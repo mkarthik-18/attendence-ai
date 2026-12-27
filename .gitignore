@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/
+*.sqlite*
+*.db
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+.DS_Store
+.pytest_cache/
