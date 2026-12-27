@@ -4,6 +4,19 @@ A classroom attendance application with teacher-reviewed face and voice matching
 
 AttendAI combines a responsive landing page and an authenticated teacher/student workspace in one FastAPI service. It is a coursework-inspired reimplementation with a fresh codebase, interface, database design and tests. See [project origins](docs/PROJECT_ORIGINS.md).
 
+## Project documentation
+
+Start with the PRD for scope, then review the architecture and task tracker before development.
+
+| Document | Purpose |
+| --- | --- |
+| [PRD.md](PRD.md) | Product requirements, features and acceptance criteria |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | System architecture, API, data model and diagrams |
+| [RULES.md](RULES.md) | Development workflow, security and privacy standards |
+| [DESIGN.md](DESIGN.md) | UI/UX system, screen structure and visual guidelines |
+| [TASK.md](TASK.md) | Complete checklist, priorities, test evidence and release gates |
+| [ML evaluation protocol](docs/MODEL_EVALUATION.md) | Threshold validation and honest reporting |
+
 ## Features
 
 | Teacher workspace | Student workspace |
@@ -109,7 +122,7 @@ web/
 tests/
   test_app.py           API integration and matching tests
 docs/
-  ARCHITECTURE.md      Data model and deployment notes
+  ARCHITECTURE.md      Supplementary data model and deployment notes
   MODEL_EVALUATION.md  ML validation plan and limitations
   PROJECT_ORIGINS.md   Reference projects and provenance
 .env.example            Safe configuration template
